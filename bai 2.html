@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký hội viên</title>
+</head>
+
+<body>
+
+    <p>Hãy sử dụng các thẻ HTML để tạo ra trang web như sau:</p>
+
+    <form action="/submit" method="post">
+        <table>
+            <tr>
+                <td class="label-cell">Họ và tên:</td>
+                <td><input type="text" name="hoten"></td>
+            </tr>
+            <tr>
+                <td>Ngày sinh:</td>
+                <td><input type="date" name="ngaysinh"></td>
+            </tr>
+            <tr>
+                <td>Giới tính:</td>
+                <td>
+                    <input type="radio" name="gt" id="nam" value="nam"> <label for="nam">Nam</label>
+                    <input type="radio" name="gt" id="nu" value="nu"> <label for="nu">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Số điện thoại:</td>
+                <td><input type="text" name="sdt"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Tên công ty:</td>
+                <td><input type="text" name="congty"></td>
+            </tr>
+            <tr>
+                <td>Vai trò trong công ty:</td>
+                <td>
+                    <select name="vaitro">
+                        <option>Giám đốc điều hành (CEO)</option>
+                        <option>Quản lý</option>
+                        <option>Nhân viên</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Quy mô công ty:</td>
+                <td>
+                    <select name="quymo">

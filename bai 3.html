@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký hội viên</title>
+</head>
+
+<body>
+
+    <p>Hãy sử dụng các thẻ HTML để tạo ra trang web như sau:</p>
+
+    <form action="#" method="post">
+        <table>
+            <tr>
+                <td class="label-column">Họ và tên:</td>
+                <td><input type="text" name="hoten"></td>
+            </tr>
+            <tr>
+                <td>Ngày sinh:</td>
+                <td><input type="date" name="ngaysinh"></td>
+            </tr>
+            <tr>
+                <td>Giới tính:</td>
+                <td>
+                    <input type="radio" name="gt" id="nam"> <label for="nam">Nam</label>
+                    <input type="radio" name="gt" id="nu"> <label for="nu">Nữ</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Số điện thoại:</td>
+                <td><input type="text" name="sdt"></td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td>Tên công ty:</td>
+                <td><input type="text" name="congty"></td>
+            </tr>
+            <tr>
+                <td>Vai trò trong công ty:</td>
+                <td>
+                    <select name="vaitro">
+                        <option>Giám đốc điều hành (CEO)</option>
+                        <option>Quản lý</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Quy mô công ty:</td>
+                <td>
+                    <select name="quymo">
+                        <option>Doanh nghiệp nhỏ</option>
+                        <option>Doanh nghiệp vừa</option>
+                        <option>Doanh nghiệp lớn</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Ngành nghề công ty:</td>
+                <td><input type="text" name="nganh"></td>
+            </tr>
+            <tr>
+                <td>Lý do tham gia câu lạc bộ:</td>
+                <td><textarea name="lydo" rows="3"></textarea></td>
+            </tr>
+            <tr>
+                <td>Kinh nghiệm lãnh đạo:</td>
+                <td><textarea name="kn" rows="3"></textarea></td>
+            </tr>
+            <tr>
+                <td>Mục tiêu khi tham gia câu lạc bộ:</td>
+                <td><textarea name="muctieu" rows="3"></textarea></td>
+            </tr>
+            <tr>
+                <td>Chương trình sự kiện mong muốn tham gia:</td>
+                <td>
+                    <input type="checkbox" id="net"> <label for="net">Networking</label>
+                    <input type="checkbox" id="work"> <label for="work">Workshops</label>
+                    <input type="checkbox" id="hoi"> <label for="hoi">Hội thảo</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Đăng ký nhận bản tin:</td>
+                <td><input type="checkbox" id="news"> <label for="news">Có</label></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="submit" value="Đăng ký hội viên"></td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+
+</html>
